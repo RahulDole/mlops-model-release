@@ -15,7 +15,7 @@ A model change goes through a pull request, a gate, a registry version, an appro
 | `release/watch.py` | Calls the endpoint every 5 seconds during a release and says which model answered |
 | `infra/up.py`, `down.py` | The endpoint's role, the alarms, the bucket and the GitHub Actions IAM user with its access key, and their removal |
 | `infra/protect.sh` | The GitHub ruleset that makes the gate required |
-| `requirements.txt` | boto3, the AWS SDK for Python, which every AWS step uses |
+| `requirements.txt` | boto3 and Botocore's CRT extra, required by the AWS login credential provider |
 | `.github/workflows/release.yml`, `rollback.yml` | The pipeline |
 
 Models, data and container come from the Hotel booking demand datasets (Antonio, de Almeida, Nunes, Data in Brief 22,
